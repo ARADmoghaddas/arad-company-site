@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080808">
+<meta name="description" content="A Corporation — building beyond limits.">
+<title>A CORPORATION | Beyond Limits</title>
+<style>
+:root{--bg:#080808;--panel:#111;--gold:#c9a45c;--muted:#a7a29a;--white:#f5f2ec}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(8,8,8,.88);backdrop-filter:blur(14px);border-bottom:1px solid #28231a}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-size:20px;letter-spacing:5px;font-weight:700}.brand span{color:var(--gold)}
+.links{display:flex;gap:26px;color:#d2cec5;font-size:12px;letter-spacing:1.5px;text-transform:uppercase}
+.links a:hover,.gold{color:var(--gold)}
+.hero{min-height:78vh;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 38%,#332817 0%,#15110b 26%,#080808 68%)}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(transparent,#080808 94%),url("assets/brand-visual.png") center 42%/cover no-repeat;opacity:.22}
+.hero-content{position:relative;padding:90px 0}
+.symbol{font-family:Georgia,serif;font-size:clamp(110px,23vw,250px);line-height:.9;color:transparent;-webkit-text-stroke:1px #d9b66e;text-shadow:0 0 45px #b88b3b55}
+h1{font-size:clamp(28px,5vw,54px);letter-spacing:clamp(5px,1.3vw,14px);margin:24px 0 8px}
+.tag{color:var(--gold);letter-spacing:4px;text-transform:uppercase;font-size:12px}
+.intro{max-width:610px;margin:24px auto;color:#c2bdb3}
+.button{display:inline-block;margin-top:22px;border:1px solid var(--gold);padding:13px 24px;color:var(--gold);font-size:11px;letter-spacing:2px;text-transform:uppercase;transition:.2s}
+.button:hover{background:var(--gold);color:#080808}
+section{padding:90px 0;border-top:1px solid #211e19}.eyebrow{color:var(--gold);font-size:11px;letter-spacing:3px;text-transform:uppercase}
+h2{font:normal clamp(28px,4vw,42px) Georgia,serif;margin:12px 0 20px}
+.about{display:grid;grid-template-columns:1fr 1.2fr;gap:70px;align-items:start}
+.about p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+.card{background:linear-gradient(145deg,#171717,#0d0d0d);border:1px solid #30291d;padding:28px;min-height:185px}
+.num{color:var(--gold);font:26px Georgia,serif}.card h3{font-size:16px;letter-spacing:1px;margin:18px 0 8px}.card p{font-size:13px;color:var(--muted);margin:0}
+.principles{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;margin-top:32px}
+.principles div{border-top:1px solid var(--gold);padding-top:18px}.principles h3{font-size:13px;letter-spacing:2px}.principles p{font-size:13px;color:var(--muted)}
+footer{padding:30px 0;color:#817b70;font-size:11px;letter-spacing:1.5px;border-top:1px solid #28231a}
+@media(max-width:700px){.links{gap:12px;font-size:9px}.brand{font-size:15px;letter-spacing:3px}.about{grid-template-columns:1fr;gap:20px}.grid,.principles{grid-template-columns:1fr}.hero{min-height:70vh}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home"><span>A</span> CORPORATION</a>
+<div class="links"><a href="#about">About</a><a href="#sectors">Sectors</a><a href="#vision">Vision</a></div>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-content">
+<div class="symbol">A</div>
+<h1>A CORPORATION</h1>
+<div class="tag">Beyond Business. Beyond Limits.</div>
+<p class="intro">A vision for building, connecting and creating opportunities across industries. One ambition. Many horizons.</p>
+<a class="button" href="#about">Explore the Corporation</a>
+</div></section>
+<section id="about"><div class="wrap about">
+<div><div class="eyebrow">01 / Who We Are</div><h2>Built on ambition.<br><span class="gold">Driven by vision.</span></h2></div>
+<p>A CORPORATION is presented as a forward-looking parent group with an ambitious, multi-industry vision. This concept site introduces its identity and planned business areas. It is a brand concept, not a claim of existing subsidiaries, licenses, investments or operating businesses.</p>
+</div></section>
+<section id="sectors"><div class="wrap">
+<div class="eyebrow">02 / Our Horizons</div><h2>Areas of ambition</h2>
+<div class="grid">
+<article class="card"><div class="num">01</div><h3>A AUTOMOTIVE</h3><p>Mobility, vehicle innovation and future transportation concepts.</p></article>
+<article class="card"><div class="num">02</div><h3>A REAL ESTATE</h3><p>Places, property development and the built environment.</p></article>
+<article class="card"><div class="num">03</div><h3>A TECHNOLOGY</h3><p>Digital products, intelligent systems and emerging technologies.</p></article>
+<article class="card"><div class="num">04</div><h3>A CAPITAL</h3><p>A future-facing investment and business strategy concept.</p></article>
+<article class="card"><div class="num">05</div><h3>A MEDIA</h3><p>Communication, creative projects and digital experiences.</p></article>
+<article class="card"><div class="num">06</div><h3>A VENTURES</h3><p>New ideas, partnerships and opportunities yet to be explored.</p></article>
+</div></div></section>
+<section id="vision"><div class="wrap">
+<div class="eyebrow">03 / The Principles</div><h2>Think further. Build smarter.</h2>
+<div class="principles">
+<div><h3>VISION</h3><p>Look beyond the immediate and imagine what can be built next.</p></div>
+<div><h3>INTEGRITY</h3><p>Build trust through responsibility, transparency and consistency.</p></div>
+<div><h3>INNOVATION</h3><p>Stay curious, challenge assumptions and keep improving.</p></div>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 A CORPORATION · CONCEPT WEBSITE</div></footer>
+</body></html>
